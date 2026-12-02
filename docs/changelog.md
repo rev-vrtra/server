@@ -1,1 +1,1 @@
-## rev-vrtra Changelog (2026-11-15)
+## rev-vrtra Changelog (2026-12-02)
